@@ -1,0 +1,13 @@
+aiogram>=3.4
+aiohttp>=3.9
+aiosqlite>=0.19
+pydantic>=2.0
+pydantic-settings>=2.0
+python-dotenv>=1.0
+
+# Optional: Redis FSM storage
+redis>=5.0
+
+# Optional: Google Sheets integration
+gspread>=6.0
+`

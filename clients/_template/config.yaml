@@ -1,0 +1,32 @@
+# Пример конфигурации для салона красоты
+bot:
+  name: "Мой бот"
+  welcome_text: "Привет! Чем могу помочь?"
+
+leads:
+  fields:
+    - name
+    - phone
+    - service
+    - comment
+  services:
+    - "Консультация"
+    - "Стрижка"
+    - "Окрашивание"
+    - "Маникюр"
+
+booking:
+  schedule:
+    days_ahead: 7
+    work_hours:
+      start: "10:00"
+      end: "19:00"
+    slot_interval: 60
+    days_off: [6, 7]
+
+sheets:
+  spreadsheet_id: "ваш_id_таблицы"
+  credentials_file: "credentials.json"
+  worksheets:
+    leads: "Заявки"
+    bookings: "Записи"
